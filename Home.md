@@ -16,9 +16,9 @@ A container is an element that can contain other elements, it can have a color b
 ### Dialog
 A floating container, similar to the default container
 
-### Navigation bar
-Extends container. Its a special container that can contain other components and should have same properties as container has
-* **Tab** A child component of the navigation, it should have styling defaults and link
+### [Navigation bar](Navigation Bar)
+Its a special container that contains a navigation bar. It requires a ```tab``` child item 
+* **Tab** A child component of the navigation, it accepts a tab name and a link address
 
 ### Headers
 Its a set of titles and subtitles in different sizes in order to create hierarchy. It should be able to be set in colors and weights.
