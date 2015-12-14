@@ -100,7 +100,7 @@ A notification for fast messages to the users
 * Warning
 * Error
 
-### Logo
+### [Logo](logo)
 A component for logo or project title
 
 ### Icons
