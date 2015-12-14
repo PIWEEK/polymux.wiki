@@ -68,6 +68,31 @@ A radio button with a label. Radio buttons should interact amongst themselves (i
 * Focused: On hover
 * Pressed
 
-### Combo
-A default dropdown list, it should include component OPTION inside and it has to be able to interact with other (Not sure how to do this yet) It could include a link option in options to link to other pages.
-* Option: Child component. A default option label in a dropdown list.
+
+### Radio
+A radio button with a label. Radio buttons should interact amongst themselves (id?, name?)
+* Default: Unchecked
+* Checked
+* Disabled
+* Focused: On hover
+* Pressed
+
+### Range
+A range selector. It should be able to edit the default range.
+
+### Spinner
+A loading component for elements with a long loading times
+
+### Progress bar
+Shows a progress bar, its loading value should be editable
+
+### Notification
+A notification for fast messages to the users
+* Success
+* Warning
+* Error
+
+### Icons
+A component for icons set
+* Icon should be editable
+* Icon set should be included in SVG
