@@ -77,7 +77,6 @@ A radio button with a label. Radio buttons should interact amongst themselves (i
 * Focused: On hover
 * Pressed
 
-
 ### Radio
 A radio button with a label. Radio buttons should interact amongst themselves (id?, name?)
 * Default: Unchecked
@@ -101,7 +100,16 @@ A notification for fast messages to the users
 * Warning
 * Error
 
+### Logo
+A component for logo or project title
+
 ### Icons
 A component for icons set
 * Icon should be editable
 * Icon set should be included in SVG
+
+### Images
+A component for random images
+* Width: Set default with
+* Height: Set default height
+It could get random placeholders from https://unsplash.it/200/300
