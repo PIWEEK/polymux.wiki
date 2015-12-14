@@ -1,6 +1,15 @@
 # Polymux documentation
 ## Set of components and its status
 
+### Colors
+A default set of colors for apps
+* Primary color
+* Secondary color
+* Text color
+* Success color
+* Warning color
+* Error color
+
 ### Container
 A container is an element that can contain other elements, it can have a color background or borders
 
