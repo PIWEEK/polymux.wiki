@@ -2,7 +2,7 @@
 ## Set of components and its status
 
 ### Colors
-A default set of colors for apps
+A default set of colors palette for apps
 * Primary color
 * Secondary color
 * Text color
