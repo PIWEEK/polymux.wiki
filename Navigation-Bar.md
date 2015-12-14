@@ -28,6 +28,7 @@ A Polymux tab accepts two attributes:
 * **tab-name**: The name and the title of the link
 * **link**: Where it links. _default: index.html_
 
+## Example
 An simple navigation bar
 ```html
 <polymux-navigation-bar distribution="space-between"></polymux-navigation-bar>
