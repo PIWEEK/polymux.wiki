@@ -1,7 +1,7 @@
 # Polymux documentation
 ## Set of components and its status
 
-### Colors
+### [Colors](Colors)
 A default set of colors palette for apps
 * Primary color
 * Secondary color
