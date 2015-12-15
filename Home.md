@@ -38,7 +38,7 @@ States
 A paragraph component can include text and link anywhere. Its the default component for text blocks.
 
 ### [Images](Image) _polymux-image_
-Adds a simple image component
+Adds a simple image component. We can set our own image or use an image placeholder.
 
 ### Unordered List
 An unordered list component.
