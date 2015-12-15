@@ -17,7 +17,7 @@ A container is a content wrapper. It allows to set the basic structure.
 A block is a section wrapper. It wraps a content section and allows to set a section structure. Its commonly used as a child of a [polymux-container](Container)
 
 ### [Dialog](Dialog) _polymux-dialog_
-A floating container, similar to the default container
+A floating container, similar to the [polymux-block](Block)
 
 ### [Navigation bar](Navigation Bar) _polymux-navigation-bar_
 Its a special container that contains a navigation bar. It requires a ```tab``` child item 
