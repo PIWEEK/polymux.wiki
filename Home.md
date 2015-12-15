@@ -10,8 +10,8 @@ A default set of colors palette for apps
 * Warning color
 * Error color
 
-### Container
-A container is an element that can contain other elements, it can have a color background or borders
+### [Container](Container) (polymux-container)
+A container is a content wrapper. It allows to set the basic structure.
 
 ### Dialog
 A floating container, similar to the default container
