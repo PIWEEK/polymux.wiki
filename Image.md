@@ -27,6 +27,6 @@ An image component has two display modes:
   * fashion: When Purr animals become nice sweaters
   * technics: Nobody ever used this category
 
-  ```html
-  <polymux-image type="cats" width="640" height="480"></polymux-image>
-  ```
+```html
+<polymux-image type="cats" width="640" height="480"></polymux-image>
+```
