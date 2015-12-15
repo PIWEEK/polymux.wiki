@@ -7,4 +7,4 @@ A paragraph component can include text and link anywhere. Its the default compon
 ```
 
 Paragraphs have one attribute
-* Link_(optional)_: The page this piece of text links to.
+* Link _(optional)_: The page this piece of text links to.
