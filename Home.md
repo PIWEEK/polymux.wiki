@@ -20,7 +20,7 @@ A block is a section wrapper. It wraps a content section and allows to set a sec
 A floating container, similar to the [polymux-block](Block)
 
 ### [Navigation bar](Navigation Bar) _polymux-navigation-bar_
-Its a special container that contains a navigation bar. It requires a ```tab``` child item 
+Its a special container that contains a navigation bar. It requires a ```tab``` child item
 * **Tab** A child component of the navigation, it accepts a tab name and a link address
 
 ### Headers
@@ -36,6 +36,9 @@ States
 
 ### [Paragraphs](Paragraphs) _polymux-paragraph_
 A paragraph component can include text and link anywhere. Its the default component for text blocks.
+
+### [Images](Image) _polymux-image_
+Adds a simple image component
 
 ### Unordered List
 An unordered list component.
@@ -110,9 +113,3 @@ A component for logo or project title
 A component for icons set
 * Icon should be editable
 * Icon set should be included in SVG
-
-### Images
-A component for random images
-* Width: Set default with
-* Height: Set default height
-It could get random placeholders from https://unsplash.it/200/300
