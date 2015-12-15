@@ -34,7 +34,7 @@ States
 * Pressed: When the element is pressed
 * Disabled: A disabled button
 
-### Paragraphs(Paragraphs) _polymux-paragraph_
+### [Paragraphs](Paragraphs) _polymux-paragraph_
 A paragraph component that can include text and links
 
 ### Unordered List
