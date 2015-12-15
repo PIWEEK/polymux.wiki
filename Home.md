@@ -10,7 +10,7 @@ A default set of colors palette for apps
 * Warning color
 * Error color
 
-### [Container](Container) _polymux-containe_)
+### [Container](Container) _polymux-container_
 A container is a content wrapper. It allows to set the basic structure.
 
 ### [Block](Block) _polymux-block_
