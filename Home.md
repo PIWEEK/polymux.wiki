@@ -10,20 +10,23 @@ A default set of colors palette for apps
 * Warning color
 * Error color
 
-### [Container](Container) (polymux-container)
+### [Container](Container) _polymux-containe_)
 A container is a content wrapper. It allows to set the basic structure.
 
-### Dialog
+### [Block](Block) _polymux-block_
+A block is a section wrapper. It wraps a content section and allows to set a section structure. Its commonly used as a child of a [polymux-container](Container)
+
+### [Dialog](Dialog) _polymux-dialog_
 A floating container, similar to the default container
 
-### [Navigation bar](Navigation Bar)
+### [Navigation bar](Navigation Bar) _polymux-navigation-bar_
 Its a special container that contains a navigation bar. It requires a ```tab``` child item 
 * **Tab** A child component of the navigation, it accepts a tab name and a link address
 
 ### Headers
 Its a set of titles and subtitles in different sizes in order to create hierarchy. It should be able to be set in colors and weights.
 
-### Button
+### [Buttons](Buttons) _polymux-button_
 A button can set its color and should have a link address.
 States
 * Normal: its normal status
@@ -31,7 +34,7 @@ States
 * Pressed: When the element is pressed
 * Disabled: A disabled button
 
-### paragraphs
+### Paragraphs(Paragraphs) _polymux-paragraph_
 A paragraph component that can include text and links
 
 ### Unordered List
