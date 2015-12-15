@@ -35,7 +35,7 @@ States
 * Disabled: A disabled button
 
 ### [Paragraphs](Paragraphs) _polymux-paragraph_
-A paragraph component is the default component for adding text. It that can link anywhere.
+A paragraph component can include text and link anywhere. Its the default component for text blocks.
 
 ### Unordered List
 An unordered list component.
