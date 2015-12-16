@@ -28,6 +28,17 @@ A Polymux tab accepts two attributes:
 * **tab-name**: The name and the title of the link
 * **link**: Where it links. _default: index.html_
 
+### Notifying elements
+Some elements can accept notifications from a tab
+
+**Notifying the [polimux-dialog](polimux-dialog) component**  
+
+```html
+<polymux-tab tab-name="Discover" notify="polymux-dialog" notify-message="This is an amazing dialog from a tab"></polymux-tab>
+```
+* **notify**: The component it notifies to. Some elements accept a notification like the [polymux-dialog](polymux-dialog) components
+* **notify-message** _optional_: An optional notification message that might be used by the component.
+
 ## Example
 An simple navigation bar
 ```html
@@ -39,11 +50,12 @@ An simple navigation bar
 </polymux-navigation-bar>
 ```
 
-An example navigation bar including a [logo](logo) component
+An example navigation bar including a [polymux-logo](logo) component and a [polymux-dialog](polymux-dialog) notification
 ```html
 <polymux-navigation-bar distribution="space-between"></polymux-navigation-bar>
   <polymux-logo project-name="polymux" image-url="image.svg"></polymux-logo>
   <nav>
+    <polymux-tab tab-name="Dialog" notify="polymux-dialog" notify-message="This is an amazing dialog from a tab"></polymux-tab>
     <polymux-tab tab-name="Home" link="index.html"></polymux-tab>
     <polymux-tab tab-name="Polymux" link="index.html"></polymux-tab>
   </nav>
