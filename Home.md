@@ -100,11 +100,8 @@ A loading component for elements with a long loading times
 ### Progress bar
 Shows a progress bar, its loading value should be editable
 
-### Notification
-A notification for fast messages to the users
-* Success
-* Warning
-* Error
+### [Notification](Notification) _polimux-notification_
+A notification message component on the top of the screen. Is commonly used for flash messaging the users about the status of an action.
 
 ### [Logo](logo)
 A component for logo or project title
