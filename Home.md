@@ -40,15 +40,11 @@ A paragraph component can include text and link anywhere. Its the default compon
 ### [Images](Image) _polymux-image_
 Adds a simple image component. We can set our own image or use an image placeholder.
 
-### Unordered List
+### [List[](List) _polymux-list_
 An unordered list component.
 * **Item** A child component of the list
 
-### Ordered List
-An ordered list component.
-* **Item** A child component of the list
-
-### Form
+### [Form](Form) _polymux-form_
 A container for for elements, it can have a title
 
 ### Input Field
@@ -103,7 +99,7 @@ Shows a progress bar, its loading value should be editable
 ### [Notification](Notification) _polimux-notification_
 A notification message component on the top of the screen. Is commonly used for flash messaging the users about the status of an action.
 
-### [Logo](logo)
+### [Logo](logo) _polimux-logo_
 A component for logo or project title
 
 ### Icons
