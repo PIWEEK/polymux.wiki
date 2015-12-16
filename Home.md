@@ -40,7 +40,7 @@ A paragraph component can include text and link anywhere. Its the default compon
 ### [Images](Image) _polymux-image_
 Adds a simple image component. We can set our own image or use an image placeholder.
 
-### [List[](List) _polymux-list_
+### [List](List) _polymux-list_
 An unordered list component.
 * **Item** A child component of the list
 
