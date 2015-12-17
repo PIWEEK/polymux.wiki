@@ -47,21 +47,15 @@ The _polymux-input_ is used to create interactive controls for forms in order to
 ### [Checkbox](Checkbox) _polymux-checkbox_
 A form component that can be turned on and off. The user can switch the state of the checkbox.
 
+### [Switch](Switch) _polymux-switch_
+Same as [polymux-checkbox](Checkbox), different layout. A form component that can be turned on and off. The user can switch the state of the checkbox.
+
 ### [Radio](Radio) _polymux-radio_
 A radio button. Radio buttons that have the same value for the name attribute are in the same "radio button group"; only one radio button in a group can be selected at a time.
 
-### Switch
-* Default: Unchecked
-* Checked
-* Disabled
-* Focused: On hover
-* Pressed
+### [Radio](Radio) _polymux-radio_
+A radio button. Radio buttons that have the same value for the name attribute are in the same "radio button group"; only one radio button in a group can be selected at a time.
 
-### Range
-A range selector. It should be able to edit the default range.
-
-### Spinner
-A loading component for elements with a long loading times
 
 ### Progress bar
 Shows a progress bar, its loading value should be editable

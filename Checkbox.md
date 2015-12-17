@@ -1,7 +1,7 @@
 ## Checkbox
 A form component that can be turned on and off. The user can switch the state of the checkbox.
 ```html
-<polymux-checkbox name="input" text="Checkbox text" checked required disabled></polymux-input>
+<polymux-checkbox name="input" text="Checkbox text" checked required disabled></polymux-checkbox>
 ```
 
 ###Attributes

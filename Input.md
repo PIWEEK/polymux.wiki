@@ -13,6 +13,7 @@ How a  _polymux-input_ works varies considerably depending on the value of its t
     * Number: A control for entering a number.
     * Password: A single-line text field whose value is obscured.
     * Date:  A datepicker for entering a date.
+    * Range:  A control for entering a number whose exact value is not important
     * Submit:  A button that submits the form.
 
 * **Name** _optional_ Will set label over the field and the field name.
