@@ -41,8 +41,8 @@ An unordered list component.
 ### [Form](Form) _polymux-form_
 A form container for form fields. It can link to result pages
 
-### [Input Field](Input)
-Its a common form field. Text, color, email, number, password or date fields available
+### [Input](Input) _polymux-input_
+The _polymux-input_ is used to create interactive controls for forms in order to accept data from the user.
 
 ### Checkbox
 A checkbox button with a label.
