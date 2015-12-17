@@ -66,7 +66,5 @@ A notification message component on the top of the screen. Is commonly used for 
 ### [Logo](logo) _polimux-logo_
 A component for logo or project title
 
-### Icons
-A component for icons set
-* Icon should be editable
-* Icon set should be included in SVG
+### [Icon](Icon) _polymux-icon_
+A component for displaying icons
