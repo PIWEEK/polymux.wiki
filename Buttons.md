@@ -7,6 +7,7 @@ It can accepts two parameters:
     * Success: It will show a success button
     * Warning: It will show a warning button
     * Error: It will show an error button
+    * Disabled: Will show a disabled button. The button will not link or notify anywhere
 
 Depending on the action required to the button it should accept more parameters:
 

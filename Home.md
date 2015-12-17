@@ -1,14 +1,8 @@
 # Polymux documentation
 ## Set of components and its status
 
-### [Colors](Colors)
-A default set of colors palette for apps
-* Primary color
-* Secondary color
-* Text color
-* Success color
-* Warning color
-* Error color
+### [Theming](Theming)
+Application theme can be edited
 
 ### [Container](Container) _polymux-container_
 A container is a content wrapper. It allows to set the basic structure.
@@ -45,16 +39,10 @@ An unordered list component.
 * **Item** A child component of the list
 
 ### [Form](Form) _polymux-form_
-A container for for elements, it can have a title
+A form container for form fields. It can link to result pages
 
-### Input Field
-Its a common text field, it should show an error message on error.
-States
-* Normal: default status
-* Focused: When user is focusing
-* Disabled: When disabled
-* Password: A password input
-* Email: An email input
+### [Input Field](Input)
+Its a common form field. Text, color, email, number, password or date fields available
 
 ### Checkbox
 A checkbox button with a label.
