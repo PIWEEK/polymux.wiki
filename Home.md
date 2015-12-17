@@ -44,13 +44,8 @@ A form container for form fields. It can link to result pages
 ### [Input](Input) _polymux-input_
 The _polymux-input_ is used to create interactive controls for forms in order to accept data from the user.
 
-### Checkbox
-A checkbox button with a label.
-* Default: Unchecked
-* Checked
-* Disabled
-* Focused: On hover
-* Pressed
+### [Checkbox](Checkbox) _polymux-checkbox_
+A form component that can be turned on and off. The user can switch the state of the checkbox.
 
 ### Switch
 * Default: Unchecked
