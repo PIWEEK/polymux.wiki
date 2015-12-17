@@ -1,4 +1,4 @@
-## Radio
+## Icon
 Displays an icon.
 ```html
 <polymux-icon icon="icon-name" width="3rem" height="3rem"></polymux-icon>
