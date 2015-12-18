@@ -16,7 +16,7 @@ By default will create a grid depending on the number of siblings. A Polymux nav
 A navigation bar child component to create links to areas of the web.
 To add tabs to your navigation bar just should add a ```<polymux-tab></polymux-tab>``` child of the navigation bar.
 ```html
-<polymux-navigation-bar distribution="space-between"></polymux-navigation-bar>
+<polymux-navigation-bar distribution="space-between">
   <nav>
       <polymux-tab tab-name="Discover"></polymux-tab>
       <polymux-tab tab-name="Projects" link="index.html"></polymux-tab>
