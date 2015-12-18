@@ -1,7 +1,7 @@
 ![Image Alt](https://github.com/PIWEEK/polymux/blob/master/polymux-design/polymux.png)
 
 # Polymux documentation
-## Set of components and its status
+## Set of components
 
 ### [Theming](Theming)
 Application theme can be edited
