@@ -1,3 +1,5 @@
+![Image Alt](https://github.com/PIWEEK/polymux/blob/master/polymux-design/polymux.png)
+
 # Polymux documentation
 ## Set of components and its status
 
